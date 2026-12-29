@@ -1,6 +1,6 @@
 # ZMPT101B
 
-An Arduino library to interact with the [ZMPT101B](http://www.zeming-e.com/file/0_2013_10_18_093344.pdf),
+An Arduino library to interact with the [ZMPT101B](https://datasheets.pro/pdf/zmpt101b),
 an active single phase AC voltage sensor module.
 
 This library is based on [Ruslan Koptev](https://github.com/rkoptev) ACS712
